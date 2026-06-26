@@ -13,5 +13,4 @@
 | `funciones.py` |  Menús de administrador y jugador |
 | `ahorcado.py` |  Juego del ahorcado |
 | `palabras.py` |  Lista de palabras para el ahorcado |
-| `juego.py` |  Versión simple del juego (un solo jugador) |
-| `TP_grupal_minijuegos.py` |  Versión grupal completa en un solo archivo |
+
