@@ -1,13 +1,4 @@
-# 🎮 TP Programación 2026 — Plataforma de Minijuegos
-
-## 🚀 Cómo ejecutar
-
-Abrí una terminal en esta carpeta y corré:
-
-```
-python main.py
-```
-
+# 🎮 TP Programación 2026 — 
 ## 👑 Usuario administrador por defecto
 
 - 👤 Usuario: `admin`
@@ -17,10 +8,10 @@ python main.py
 
 | Archivo | Descripción |
 |---------|-------------|
-| `main.py` | 🎯 Punto de entrada principal |
-| `usuarios.py` | 👥 Registro, login y funciones de admin |
-| `funciones.py` | 📋 Menús de administrador y jugador |
-| `ahorcado.py` | 🪢 Juego del ahorcado |
-| `palabras.py` | 📝 Lista de palabras para el ahorcado |
-| `juego.py` | 🕹️ Versión simple del juego (un solo jugador) |
-| `TP_grupal_minijuegos.py` | 🎊 Versión grupal completa en un solo archivo |
+| `main.py` |  Punto de entrada principal |
+| `usuarios.py` |  Registro, login y funciones de admin |
+| `funciones.py` |  Menús de administrador y jugador |
+| `ahorcado.py` |  Juego del ahorcado |
+| `palabras.py` |  Lista de palabras para el ahorcado |
+| `juego.py` |  Versión simple del juego (un solo jugador) |
+| `TP_grupal_minijuegos.py` |  Versión grupal completa en un solo archivo |
